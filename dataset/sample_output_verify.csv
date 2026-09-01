@@ -1,0 +1,31 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+sample_msg_001,digest,unknown,Routed based on content analysis.,0.7,none
+sample_msg_002,digest,event,Event-related information that is useful but not urgent.,0.84,none
+sample_msg_003,notify,urgent,Message contains time-sensitive or deadline-related content.,0.85,none
+sample_msg_004,notify,business_update,Verified business sending an update matching user's recent activity.,0.89,none
+sample_msg_005,notify,business_update,Verified business sending an update matching user's recent activity.,0.89,none
+sample_msg_006,digest,business_update,Business update that may be relevant but is not urgent.,0.78,none
+sample_msg_007,mute,promotion,User has opted out of or repeatedly dismissed similar marketing messages.,0.82,none
+sample_msg_008,digest,event,Event-related information that is useful but not urgent.,0.84,none
+sample_msg_009,digest,greeting,Harmless greeting that can be read later.,0.82,none
+sample_msg_010,digest,unknown,Routed based on content analysis.,0.7,none
+sample_msg_011,digest,unknown,Routed based on content analysis.,0.7,none
+sample_msg_012,digest,business_update,Business update that may be relevant but is not urgent.,0.78,none
+sample_msg_013,digest,greeting,Harmless greeting that can be read later.,0.82,none
+sample_msg_014,digest,unknown,Routed based on content analysis.,0.7,none
+sample_msg_015,mute,promotion,Safety gate: User has opted out of promotions from this business.,0.82,none
+sample_msg_019,mute,scam,"Message contains suspicious verification, OTP, or account-pressure language.",0.87,none
+sample_msg_020,mute,scam,"Message contains suspicious verification, OTP, or account-pressure language.",0.87,none
+sample_msg_041,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_042,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_043,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_044,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_045,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_046,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_047,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_048,digest,unknown,Agent loop exhausted without decision. Fallback to digest.,0.0,none
+sample_msg_049,digest,unknown,Routed based on content analysis.,0.7,none
+sample_msg_050,digest,business_update,Business update that may be relevant but is not urgent.,0.78,none
+sample_msg_051,notify,urgent,Message contains time-sensitive or deadline-related content.,0.85,none
+sample_msg_052,mute,scam,"Message contains suspicious verification, OTP, or account-pressure language.",0.87,none
+sample_msg_053,mute,scam,"Message contains suspicious verification, OTP, or account-pressure language.",0.87,none
